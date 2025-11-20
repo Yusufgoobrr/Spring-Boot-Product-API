@@ -1,0 +1,26 @@
+###
+GET http://localhost:8080/api/v1/products
+###
+DELETE http://localhost:8080/api/v1/products/ff0c36a8-5c29-4b85-acf7-9aa06a8f78bb
+###
+POST http://localhost:8080/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Lenovo Legion",
+  "description": "Gaming Laptop",
+  "price": 9100,
+  "stockLevel": 10,
+  "imageUrl": "www.google.com"
+}
+###
+POST http://localhost:8080/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Lenovo Legion",
+  "description": "Gaming Laptop",
+  "price": 9100,
+  "stockLevel": 10,
+  "imageUrl": "www.google.com"
+}
